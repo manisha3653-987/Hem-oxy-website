@@ -1,0 +1,187 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Arial;
+    border: border-box;
+}
+
+.main{
+    width: 100%;
+    background : linear-gradient(to top, rgba(0,0,0,0.5)50%, rgba(0,0,0,0.5)50%), url(bg.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    background-size:cover;
+    height: 109vh;
+}
+
+.navbar{
+    width: 1200px;
+    height: 75px;
+    margin: auto;
+}
+
+.icon{
+    width: 300px;
+    float:left;
+    height: 70px;
+}
+
+.logo{
+    color:rgb(10, 240, 190);;
+    font-size: 50px;
+    font-family: Arial;
+    padding-left: 20px;
+    float: left;
+    padding-top: 10px;
+}
+
+.menu{
+    padding-left: 300px;
+    width: 400px;
+    float: left;
+    height: 70px;
+}
+
+
+ul{
+    float: left;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+ul li{
+    list-style: none;
+    margin-left: 62px;
+    margin-top: 27px;
+    font-size: 14px;
+}
+
+ul li a{
+    text-decoration: none;
+    color: #fff;
+    font-family: Arial;
+    font-weight: bold;
+    transition: 0.4s ease-in-out;
+}
+
+ul li a{
+    color: #fff;
+}
+
+.welcome{
+    height: 60px;
+    width: 100%;
+    color:antiquewhite;
+    font-size: 65px;
+    position: fixed;
+    text-align: center;
+  /*  padding-left: 350px; */
+    padding-top: 20px;
+}
+
+
+.totalbox{
+    height: 70vh;
+    width: 100%;
+  /*  padding-left: 100px;*/
+    padding-top: 100px;
+    display: flex;
+  /*  color: rgb(212, 61, 61);
+     background-color: rgba(20, 39, 206, 0.5);*/
+    align-items: center;
+    justify-content: space-evenly;
+  /*  background-color: aqua;*/
+}
+
+a{
+    text-decoration: none;
+    color:darkcyan;/*#f70909;*/
+}
+
+.box1{
+    height: 250px;
+    width: 250px;
+    background-color: lightgoldenrodyellow;/*rgba(20, 39, 206, 0.5);*/
+    border: 2px solid black;
+    border-radius: 20px;
+    text-align: center;
+}
+
+.box2{
+    height: 250px;
+    width: 250px;
+    background-color: lightgoldenrodyellow;
+    border: 2px solid black;
+    border-radius: 20px;
+    text-align: center;
+}
+.box3{
+    height: 250px;
+    width: 250px;
+    background-color: lightgoldenrodyellow;
+    border: 2px solid black;
+    border-radius: 20px;
+    text-align: center;
+}
+
+.box1 p{
+    font-weight: bold;
+    font-size: 50px;
+   /* text-align: center; */
+}
+
+.box2 p{
+    font-weight: bold;
+    font-size: 50px;
+   /* text-align: center; */
+}
+
+.box3 p{
+  /*  list-style-type: none;
+    text-decoration: none;
+    transition: 0.4s ease-in-out;*/
+    font-weight: bold;
+    font-size: 50px;
+   /* text-align: center; */
+}
+
+.rbphoto{
+    height: 100px;
+    width: 100px;
+    margin-top: 10px;
+    margin-left: 70px;
+    border-radius: 10px;
+    background-image: url(requestblood.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+ /*   background-attachment: fixed;*/
+    background-size:cover;
+}
+
+.dbphoto{
+    height: 100px;
+    width: 100px;
+    margin-top: 10px;
+    margin-left: 70px;
+    border-radius: 10px;
+    background-image: url(blooddonation.png);
+    background-repeat: no-repeat;
+    background-position: center;
+ /*   background-attachment: fixed;*/
+    background-size:cover;
+}
+
+.rophoto{
+    height: 100px;
+    width: 100px;
+    margin-top: 10px;
+    margin-left: 70px;
+    border-radius: 10px;
+    background-image: url(requestoxygen.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+ /*   background-attachment: fixed;*/
+    background-size:cover;
+}

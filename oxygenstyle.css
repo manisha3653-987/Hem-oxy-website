@@ -1,0 +1,202 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Arial;
+    border: border-box;
+}
+
+.main{
+    width: 100%;
+    background : linear-gradient(to top, rgba(0,0,0,0.5)50%, rgba(0,0,0,0.5)50%), url(bg.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    background-size:cover;
+    height: 100%;
+}
+
+.navbar{
+    width: 1200px;
+    height: 75px;
+    margin: auto;
+}
+
+.icon{
+    width: 300px;
+    float:left;
+    height: 70px;
+}
+
+.logo{
+    color: rgb(10, 240, 190);
+    font-size: 50px;
+    font-family: Arial;
+    padding-left: 20px;
+    float: left;
+    padding-top: 10px;
+}
+
+.menu{
+    padding-left: 350px;
+    width: 400px;
+    float: left;
+    height: 70px;
+}
+
+
+ul{
+    float: left;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+ul li{
+    list-style: none;
+    margin-left: 62px;
+    margin-top: 27px;
+    font-size: 14px;
+}
+
+ul li a{
+    text-decoration: none;
+    color: #fff;
+    font-family: Arial;
+    font-weight: bold;
+    transition: 0.4s ease-in-out;
+}
+
+ul li a{
+    color: #fff;
+}
+
+.head{
+    height: 30px;
+    width: 500px;
+    margin-top: 40px;
+    margin-left: 500px;
+    color:antiquewhite;
+    display: flex;
+    align-items: center;
+    font-size: 45px;
+    position:static;
+    text-align: center;
+  /*  padding-left: 350px; */
+    padding-top: 20px;
+}
+
+.oxy1{
+    height: 450px;
+    width: 100%;
+    margin-top: 60px;
+    display: flex;
+    background-color:rgba(255, 255, 255,0.2); 
+    align-items: center;
+}
+
+.oxygenpara1{
+     height: 350px;
+    width: 700px;
+    margin-top: 10px;
+    margin-left: 70px;
+    border-radius: 10px;
+    background-color: #fff;
+    margin-bottom: 50px;
+
+    .contain {
+        width: 100%;
+        max-width: 600px;
+        margin: 0 auto;
+        font-family: Arial, sans-serif;
+    }
+    .contain .center-text p{
+        font-size: large;
+        background-color: aqua;
+    }
+    .contain .p1 p{
+        text-align:center;
+        font-size: x-large;
+        font-weight:bolder;
+    }
+    .contain .order{
+        margin-left: 200px;
+        height: 40px;
+        width: 200px;
+        text-align: center;
+        font-weight: bolder;
+        font-size: xx-large;
+        background-color: aquamarine;
+        border-radius: 15px;
+    }
+    .center-text {
+        text-align: center;
+    }
+    .spaced-table {
+        width: 100%;
+        border-collapse: collapse;
+    }
+    .spaced-table tr{
+        text-decoration-color: rgb(201, 65, 65);
+    }
+    .spaced-table td, .spaced-table th {
+        padding: 10px;
+        text-align: left;
+    }
+    .spaced-table th {
+        background-color: #f2f2f2;
+    }
+}
+
+
+.oxygenphoto1{
+    height: 400px;
+    width: 400px;
+    margin-top: 10px;
+    margin-left: 70px;
+    border-radius: 10px;
+    background-image: url(Ecylinder.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size:cover;
+
+}
+
+
+.oxygenphoto2{
+    height: 400px;
+    width: 400px;
+    margin-top: 10px;
+    margin-left: 70px;
+    border-radius: 10px;
+    background-image: url(Dcylinder.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size:cover;
+
+}
+
+.oxygenphoto3{
+    height: 400px;
+    width: 400px;
+    margin-top: 10px;
+    margin-left: 70px;
+    border-radius: 10px;
+    background-image: url(M4cylinder.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size:cover;
+
+}
+
+.oxygenphoto4{
+    height: 400px;
+    width: 400px;
+    margin-top: 10px;
+    margin-left: 70px;
+    border-radius: 10px;
+    background-image: url(M2cylinder.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size:cover;
+
+}
